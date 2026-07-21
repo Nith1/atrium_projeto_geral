@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; }
+
+  .slide {
+    width: 1080px;
+    position: relative;
+    background: #08070f;
+  }
+
+  .foto {
+    width: 1080px;
+    height: auto;
+    display: block;
+  }
+
+  .painel {
+    position: relative;
+    padding: 70px 70px 60px 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+  }
+
+  .ribbon {
+    position: absolute;
+    top: -30px;
+    right: 60px;
+    background: linear-gradient(135deg, #EF4444, #DC2626);
+    color: #F2F1FA;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    padding: 14px 28px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(220, 38, 38, 0.4);
+    z-index: 3;
+  }
+
+  .linha-preco-urgencia {
+    display: flex;
+    gap: 28px;
+    margin-top: 20px;
+  }
+
+  .preco-box {
+    flex: 1;
+    background: #131022;
+    border: 1px solid rgba(230, 228, 255, 0.09);
+    border-radius: 20px;
+    padding: 32px 36px;
+  }
+  .preco-de {
+    font-size: 22px;
+    font-weight: 600;
+    color: rgba(242, 241, 250, 0.45);
+    text-decoration: line-through;
+  }
+  .preco-por-label {
+    margin-top: 14px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(242, 241, 250, 0.55);
+  }
+  .preco-por {
+    font-size: 64px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: #818CF8;
+    line-height: 1;
+    margin-top: 6px;
+  }
+  .preco-tag {
+    display: inline-block;
+    margin-top: 18px;
+    background: rgba(239, 68, 68, 0.15);
+    color: #F87171;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 999px;
+  }
+
+  .qr-box {
+    width: 260px;
+    background: #131022;
+    border: 1px solid rgba(230, 228, 255, 0.09);
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+  .qr-box img { width: 170px; height: 170px; border-radius: 8px; }
+  .qr-box span {
+    font-size: 17px;
+    font-weight: 600;
+    color: rgba(242, 241, 250, 0.7);
+    line-height: 1.4;
+  }
+
+  .urgencia-box {
+    background: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    border-radius: 20px;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .urgencia-icon { font-size: 40px; flex-shrink: 0; }
+  .urgencia-titulo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #F87171;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+  .urgencia-texto {
+    margin-top: 6px;
+    font-size: 20px;
+    font-weight: 500;
+    color: rgba(242, 241, 250, 0.75);
+  }
+
+  .cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: #6366F1;
+    color: #F2F1FA;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    padding: 30px;
+    border-radius: 18px;
+  }
+
+  .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+  }
+  .footer-logo { display: flex; align-items: center; gap: 12px; }
+  .footer-logo img { width: 32px; }
+  .footer-logo span {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: rgba(242, 241, 250, 0.85);
+  }
+  .footer-url {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(242, 241, 250, 0.45);
+  }
+</style>
+</head>
+<body>
+
+  <div class="slide">
+    <img class="foto" src="banner-sem-capuz-original.png" />
+
+    <div class="painel">
+      <div class="ribbon">★ ESTREIA DE CAMPANHA</div>
+
+      <div class="linha-preco-urgencia">
+        <div class="preco-box">
+          <div class="preco-de">De R$ 150,00</div>
+          <div class="preco-por-label">Por apenas</div>
+          <div class="preco-por">R$ 130,00</div>
+          <div class="preco-tag">Preço de lançamento</div>
+        </div>
+
+        <div class="qr-box">
+          <img src="qr-sem-capuz.png" />
+          <span>Escaneie e garanta a sua</span>
+        </div>
+      </div>
+
+      <div class="urgencia-box">
+        <div class="urgencia-icon">⏱</div>
+        <div>
+          <div class="urgencia-titulo">Restam apenas 10 vagas</div>
+          <div class="urgencia-texto">Sinal de 50% garante a peça — oferta só durante a campanha.</div>
+        </div>
+      </div>
+
+      <div class="cta">GARANTA A SUA AGORA →</div>
+
+      <div class="footer">
+        <div class="footer-logo">
+          <img src="atrium-icon.png" />
+          <span>ATRIUM</span>
+        </div>
+        <div class="footer-url">atriumreserva.com.br</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

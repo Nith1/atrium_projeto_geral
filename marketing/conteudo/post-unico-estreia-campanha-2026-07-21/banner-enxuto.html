@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; }
+
+  .slide {
+    width: 1080px;
+    position: relative;
+    background: #08070f;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 56px 60px 0 60px;
+  }
+  .logo { display: flex; align-items: center; gap: 14px; }
+  .logo img { width: 44px; }
+  .logo span {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #F2F1FA;
+  }
+  .ribbon {
+    background: linear-gradient(135deg, #EF4444, #DC2626);
+    color: #F2F1FA;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    padding: 12px 22px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.35);
+  }
+
+  .corpo {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    padding: 20px 0 0 60px;
+  }
+
+  .coluna-texto {
+    flex: 1;
+    padding-bottom: 60px;
+    padding-right: 20px;
+  }
+
+  h1 {
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    color: #F2F1FA;
+    text-transform: uppercase;
+  }
+  h1 .destaque { color: #818CF8; }
+
+  .tagline {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: rgba(242, 241, 250, 0.7);
+    max-width: 480px;
+  }
+
+  .preco-box {
+    margin-top: 40px;
+    background: #131022;
+    border: 1px solid rgba(230, 228, 255, 0.09);
+    border-radius: 20px;
+    padding: 30px 34px;
+    max-width: 460px;
+  }
+  .preco-de {
+    font-size: 22px;
+    font-weight: 600;
+    color: rgba(242, 241, 250, 0.45);
+    text-decoration: line-through;
+  }
+  .preco-por-label {
+    margin-top: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(242, 241, 250, 0.55);
+  }
+  .preco-por {
+    font-size: 62px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    color: #818CF8;
+    line-height: 1;
+    margin-top: 4px;
+  }
+  .preco-tag {
+    display: inline-block;
+    margin-top: 16px;
+    background: rgba(239, 68, 68, 0.15);
+    color: #F87171;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    border-radius: 999px;
+  }
+
+  .urgencia {
+    margin-top: 48px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #F87171;
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 34px;
+    background: #6366F1;
+    color: #F2F1FA;
+    font-size: 28px;
+    font-weight: 800;
+    padding: 24px 40px;
+    border-radius: 16px;
+  }
+
+  .coluna-foto {
+    width: 380px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  .coluna-foto img {
+    width: 100%;
+    display: block;
+  }
+
+  .rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 60px;
+    border-top: 1px solid rgba(230, 228, 255, 0.09);
+  }
+  .rodape-qr { display: flex; align-items: center; gap: 18px; }
+  .rodape-qr img { width: 90px; height: 90px; border-radius: 6px; }
+  .rodape-qr span {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(242, 241, 250, 0.65);
+    max-width: 200px;
+    line-height: 1.35;
+  }
+  .rodape-url {
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(242, 241, 250, 0.45);
+  }
+</style>
+</head>
+<body>
+
+  <div class="slide">
+    <div class="topo">
+      <div class="logo">
+        <img src="atrium-icon.png" />
+        <span>ATRIUM</span>
+      </div>
+      <div class="ribbon">★ ESTREIA DE CAMPANHA</div>
+    </div>
+
+    <div class="corpo">
+      <div class="coluna-texto">
+        <h1>Combat<br /><span class="destaque">Shirt</span></h1>
+        <p class="tagline">Discrição, proteção e resistência em qualquer missão.</p>
+
+        <div class="urgencia">⏱ Vagas por tempo limitado</div>
+
+        <div class="cta">VER CAMPANHA →</div>
+      </div>
+
+      <div class="coluna-foto">
+        <img src="foto-recorte-sem-capuz.png" />
+      </div>
+    </div>
+
+    <div class="rodape">
+      <div class="rodape-qr">
+        <img src="qr-todas-campanhas.png" />
+        <span>Escaneie e veja a campanha</span>
+      </div>
+      <div class="rodape-url">atriumreserva.com.br</div>
+    </div>
+  </div>
+
+</body>
+</html>

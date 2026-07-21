@@ -52,6 +52,13 @@ direto no Supabase (via SQL Editor, sem CLI linkada):
 subir esse código pra outro ambiente/projeto Supabase novo, rodar as duas
 primeiro (nessa ordem).
 
+**Admin pode segurar reserva sem pagamento (sessão 2026-07-21):** botão
+"Aceitar reserva" na lista de Pedidos trava o estoque na hora (sem exigir
+pagamento confirmado) — pro caso de colega que vai acertar por fora. Pedido
+continua "aguardando pagamento"; cancelar depois libera a vaga normalmente.
+Migração `20260723000000_aceitar_reserva_sem_pagamento.sql` já aplicada no
+Supabase.
+
 ## O que pode esperar
 
 **Pra tirar das costas:** processos manuais de venda — candidato a virar skill via `/mapear-rotinas`.
